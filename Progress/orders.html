@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Tracking</title>
+    <link rel="stylesheet" href="Css/orders.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="Javascript/data/orderData.js" defer></script>
+    <script src="Javascript/orders.js" defer></script>
+</head>
+
+<body>
+    <main class="history-container">
+        <header class="history-header">
+            <h1>Orders/Purchase History</h1>
+        </header>
+
+        <div class="table-wrapper">
+            <table id="orders-table">
+                <thead>
+                    <tr>
+                        <th>Order Number</th>
+                        <th>Customer Name</th>
+                        <th>Total Amount</th>
+                        <th>Payment Method</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+
+        <div id="pageEnd">
+            <div id="return">
+                <button id="returnBtn" onclick="window.location.href='user-page.html'">&lt;back</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>

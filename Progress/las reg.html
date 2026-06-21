@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Auto Spares - Register</title>
+    <link rel="stylesheet" href="Css/las reg.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="Javascript/navbardAndFooter.js" defer></script>
+    <script src="Javascript/profileOrLogIn.js" defer></script>
+    <script src="Javascript/register.js" defer></script>
+    <script src="Javascript/profile.js" defer></script>
+</head>
+
+<body class="register-page">
+    <header id="navigation">
+        <div></div>
+    </header>
+
+    <div class="register-wrapper">
+        <div class="register-card">
+            <h2>LEGACY <span class="blue-text">AUTO SPARES</span></h2>
+            <h3 class="reg-title">REGISTER</h3>
+            <form id="regsitrForm">
+                <div class="input-group">
+                    <label>Email Address :</label>
+                    <input type="email" name="email" id="email">
+                </div>
+                <div class="input-group">
+                    <label>Phone Number :</label>
+                    <input type="tel" name="phone" id="phone">
+                </div>
+                <div class="input-group">
+                    <label>Password :</label>
+                    <input type="password" name="password" id="password" minlength="8" maxlength="21">
+                    <span class="togglePassword" class="toggle-btn">Show</span>
+                </div>
+                <div class="input-group">
+                    <label>Confirm Password :</label>
+                    <input type="password" name="confirm-password" id="confirm-password">
+                    <span class="togglePassword" class="toggle-btn">Show</span>
+                </div>
+                <p id="message"></p>
+                <p id = "completionMessage"></p>
+                <button id="exitPage" onclick="location.href='browse-products.html'"> Browse Products </button>
+                <a href="las login.html" p class="login-link">Already have account? (Click to log in)</p></a>
+                <button type="submit" class="btn-register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <footer id="footer">
+        <div></div>
+    </footer>
+</body>
+</html>

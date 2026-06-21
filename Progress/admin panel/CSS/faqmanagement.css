@@ -1,0 +1,378 @@
+.app{
+    display:flex;
+    min-height:100vh;
+    background:#f5f7fb;
+}
+/*Text*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto ;
+    font-weight: auto;
+    font-style: normal;
+}
+
+.main{
+    margin-left:280px;
+    width:calc(100% - 280px);
+    padding:20px 35px;
+}
+/* =========================
+   HEADER CARD
+========================= */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:30px;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.page-title{
+    font-size:32px;
+    font-weight:700;
+    color:#111827;
+}
+
+.page-welcome{
+    display:block;
+    margin-top:6px;
+    color:#6b7280;
+    font-size:15px;
+}
+
+.admin-chip{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#f8fafc;
+    padding:10px 18px;
+    border-radius:14px;
+}
+
+.admin-avatar{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#3167e7;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:600;
+}
+
+/* =========================
+   PANEL
+========================= */
+
+.panel{
+    width:100%;
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+/* =========================
+   MESSAGE
+========================= */
+
+.msg{
+    margin-bottom:20px;
+    padding:12px 16px;
+    border-radius:10px;
+    display:none;
+}
+
+.msg.success{
+    display:block;
+    background:#dcfce7;
+    color:#166534;
+}
+
+.msg.error{
+    display:block;
+    background:#fee2e2;
+    color:#991b1b;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+
+.toolbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.filter-tabs{
+    display:flex;
+    gap:12px;
+}
+
+.filter-tab{
+    border:none;
+    background:#eef2ff;
+    color:#3167e7;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.filter-tab.active{
+    background:#3167e7;
+    color:#fff;
+}
+
+.add-btn{
+    background:#3167e7;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* =========================
+   FAQ LIST
+========================= */
+
+.faq-list{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* =========================
+   FAQ CARD
+========================= */
+
+.faq-card{
+    border:1px solid #e5e7eb;
+    border-radius:18px;
+    padding:24px;
+    background:#fff;
+    transition:.25s;
+}
+
+.faq-card:hover{
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.faq-meta{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.faq-user{
+    color:#64748b;
+    font-size:14px;
+}
+
+.faq-badge{
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.faq-badge.answered{
+    background:#dcfce7;
+    color:#15803d;
+}
+
+.faq-badge.unanswered{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.faq-subject{
+    font-size:14px;
+    color:#3167e7;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.faq-question{
+    font-size:18px;
+    font-weight:600;
+    color:#111827;
+    margin-bottom:15px;
+}
+
+.faq-answer{
+    background:#f8fafc;
+    border-left:4px solid #3167e7;
+    padding:16px;
+    border-radius:10px;
+    margin-bottom:18px;
+    color:#374151;
+}
+
+.faq-answer.empty{
+    border-left-color:#d1d5db;
+    color:#9ca3af;
+}
+
+/* =========================
+   ANSWER BOX
+========================= */
+
+.answer-area{
+    width:100%;
+    min-height:120px;
+    border:1px solid #dbe1ea;
+    border-radius:12px;
+    padding:15px;
+    resize:vertical;
+    font-family:inherit;
+    margin-bottom:15px;
+}
+
+.answer-area:focus{
+    outline:none;
+    border-color:#3167e7;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.faq-actions{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+}
+
+.btn-clear{
+    border:none;
+    background:#e5e7eb;
+    color:#374151;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.btn-answer{
+    border:none;
+    background:#3167e7;
+    color:white;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-state{
+    text-align:center;
+    padding:60px;
+    color:#64748b;
+    font-size:16px;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.faq-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:999;
+}
+.faq-overlay.open{
+    display:flex;
+}
+.faq-box{
+    width:650px;
+    max-width:95%;
+    background:#fff;
+    border-radius:22px;
+    padding:28px;
+}
+
+.faq-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.faq-title{
+    font-size:24px;
+    font-weight:700;
+}
+
+.faq-close{
+    border:none;
+    background:none;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.faq-field{
+    margin-bottom:18px;
+}
+
+.faq-label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.faq-input{
+    width:100%;
+    border:1px solid #dbe1ea;
+    border-radius:12px;
+    padding:12px 15px;
+    font-family:inherit;
+}
+
+.faq-textarea{
+    resize:vertical;
+}
+
+.faq-btn{
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.faq-btn-cancel{
+    background:#e5e7eb;
+}
+
+.faq-btn-save{
+    background:#3167e7;
+    color:#fff;
+}
+
+.content{
+    width:100%;
+    padding:0;
+    margin:0;
+    display:block;
+}

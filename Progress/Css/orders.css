@@ -1,0 +1,144 @@
+/*Text*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto ;
+    font-weight: auto;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc;
+    font-family: 'Inter', sans-serif;
+    color: #475569;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.history-container {
+    width: 100%;
+    max-width: 1100px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.history-header h1 {
+    font-size: 24px;
+    color: #1e293b;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+#orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Header Row Styling */
+#orders-table thead tr {
+    background-color: #f1f5f9;
+}
+
+#orders-table th {
+    padding: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #94a3b8;
+    text-transform: capitalize;
+}
+
+/* Body Row Styling */
+#orders-table td {
+    padding: 20px 16px;
+    font-size: 15px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Status Labels & Dots */
+.status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status::before {
+    content: '';
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.row-highlight:hover {
+    background-color: #8d8d90;
+}
+
+
+
+/* Pagination Styling */
+#pageEnd{
+    display: flex;
+    justify-content: space-between;
+}
+
+#return{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 30px;
+    gap: 8px;
+}
+
+#returnBtn{
+    border:none;
+    font-family: "Playfair Display", serif;
+    background-color: inherit;
+    color: rgb(45, 43, 43);
+    font-weight: 800;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#pagination {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-top: 30px;
+    gap: 8px;
+}
+
+.page-btn, #next-btn {
+    border: none;
+    background: transparent;
+    padding: 8px 14px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+    color: #64748b;
+}
+
+.page-btn.active {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.page-btn:hover:not(.active) {
+    background-color: #f1f5f9;
+}

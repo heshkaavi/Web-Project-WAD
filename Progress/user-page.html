@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Profile</title>
+    <link rel="stylesheet" href="Css/user-page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="Javascript/navbardAndFooter.js" defer></script>
+    <script src="Javascript/profileOrLogIn.js" defer></script>
+    <script src="Javascript/profile.js" defer></script>
+    <script src="Javascript/orderTracking.js" defer></script>
+</head>
+
+<!-- Navigation -->
+<header id="navigation">
+    <div></div>
+</header>
+
+<!-- Page -->
+<main class="profile-grid">
+    <div class="col-left">
+        <div class="card contact-card" id="contact-card">
+            <div class="avatar-circle">
+                <img src="Image/avatar 1.png" alt="profile picture" class="avatar-image">
+            </div>
+            <h2 class="card-title">CONTACT DETAILS</h2>
+            <div class="detail-item">
+                <i class="fas fa-phone-alt"></i>
+                <span class="card-detail" class="card-detail">Phone Number: </span>
+            </div>
+            <div class="detail-item">
+                <i class="far fa-envelope"></i>
+                <span class="card-detail">Email Address:</span>
+            </div>
+            <div class="detail-item">
+                <i class="fas fa-phone-alt"></i>
+                <span class="card-detail">Address:</span>
+            </div>
+            <div class="edit-profile-btn">
+                <button class="edit-profile-btn" onclick="openEdit()">EDIT PROFILE</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="card-container">
+        <div class="tracking-card">
+            <h2 class="card-title">Order Tracking</h2>
+            <div class="p-row head">
+                <span class="card-detail">Order Number</span>
+                <span class="card-detail">Amount</span>
+                <span class="card-detail">Status</span>
+            </div>
+
+            <div class="tracking-list" id="order-list">
+            </div>
+
+            <div class="button-container">
+                <a href="orders.html" class="primary-button">View Orders/Purchase History</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="card banking-card" id="banking-card">
+        <h2 class="card-title">BANKING DETAILS</h2>
+        <div class="detail-item">
+            <i class="fas fa-university"></i>
+            <span class="card-detail">Bank Name:</span>
+        </div>
+        <div class="detail-item">
+            <i class="far fa-user"></i>
+            <span class="card-detail">Account Holder's Name: </span>
+        </div>
+        <div class="detail-item">
+            <i class="far fa-credit-card"></i>
+            <span class="card-detail">Card Number:</span>
+        </div>
+        <div class="detail-item">
+            <i class="fas fa-credit-card"></i>
+            <span class="card-detail">Card Type: </span>
+        </div>
+        <div class="edit-details-btn">
+            <button class="edit-details-btn" onclick="openBankingModal()">
+                EDIT DETAILS
+            </button>
+        </div>
+    </div>
+    
+</main>
+
+<!--Input box for user profile -->
+<div id="modal" class="modal">
+    <div class="edit-card">
+        <h2 class="sub-title">EDIT PROFILE</h2>
+
+        <form id="editProfileForm">
+            <div class="input-box">
+                <label>Email Address:</label>
+                <input type="email" id="profileEmail" placeholder="example@example.com">
+            </div>
+            <div class="input-box">
+                <label>Phone Number:</label>
+                <input type="text" id="profileNumber" placeholder="000 000 0000">
+            </div>
+            <div class="input-box">
+                <label>Address:</label>
+                <input type="text" id="profileAddress">
+            </div>
+            <p class="message"></p>
+            <div class="btn-group">
+                <button type="submit" id="submit-btn">SAVE CHANGES</button>
+                <button type="button" id="cancel-btn" onclick="closeEdit()">CANCEL</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- Input box for banking details -->
+
+<div id="banking-modal" class="banking-modal-overlay">
+    <div class="banking-edit-card">
+        <h2 class="banking-sub-title">EDIT BANKING DETAILS</h2>
+
+        <form id="banking-form">
+            <div class="banking-input-box">
+                <label>Bank Name:</label>
+                <input type="text" placeholder="e.g. Chase" id="bankName">
+            </div>
+
+            <div class="banking-input-box">
+                <label>Account Holder's Name:</label>
+                <input type="text" placeholder="John Doe" id="accountHolderName">
+            </div>
+
+            <div class="banking-input-box">
+                <label>Card Number:</label>
+                <input type="text" placeholder="0000 0000 0000 0000" id="cardNumber">
+            </div>
+
+            <div class="banking-input-box">
+                <label>Card Type:</label>
+                <select class="banking-select" id="cardType">
+                    <option value="visa">Visa</option>
+                    <option value="mastercard">Mastercard</option>
+                    <option value="amex">American Express</option>
+                </select>
+            </div>
+
+            <p class="message"></p>
+            <div class="banking-btn-group">
+                <button type="submit" id="banking-submit-btn">SAVE CHANGES</button>
+                <button type="button" id="banking-cancel-btn" onclick="closeBankingModal()">CANCEL</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div id="logOut" class="modal">
+    <div class="banking-edit-card">
+        <p id="warning-message">Are you sure you want to log out of your account?</p>
+        <div class="banking-btn-group">
+            <button type="submit" id="banking-submit-btn" onclick="exitProfile()">LOG OUT</button>
+            <button type="button" id="banking-cancel-btn" onclick="closeWarningLogOut()">CANCEL</button>
+        </div>
+    </div>
+</div>
+
+<div id="warning" class="modal">
+    <div class="banking-edit-card">
+        <p id="warning-message">Are you sure you want to delete your account?</p>
+        <div class="banking-btn-group">
+            <button type="submit" id="banking-submit-btn" onclick="deleteAccount()">DELETE ACCOUNT</button>
+            <button type="button" id="banking-cancel-btn" onclick="closeWarning()">CANCEL</button>
+        </div>
+    </div>
+</div>
+<div class="account-actions-wrapper">
+    <div class="logout-action-container">
+        <button class="btn-action logout-btn" onclick="warnLogOut()">Log Out</button>
+    </div>
+
+    <div class="delete-action-container">
+        <button class="btn-action delete-account-btn" onclick="warnUser()">Delete Account</button>
+    </div>
+</div>
+
+<!-- FOOTER SECTION -->
+<footer id="footer">
+    <div></div>
+</footer>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+.sidebar {
+    width: 280px; 
+    background: linear-gradient(180deg, #0f172a, #08101d);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+}
+
+.content, .main-content {
+    margin-left: 280px; 
+    width: calc(100% - 280px);
+    padding: 30px;
+}
+.logout {
+    margin-top: auto; 
+    padding: 0 24px;   
+}
+
+.logout a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}

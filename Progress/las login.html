@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="Css/las login.css">
+    <title>Legacy Auto Spares - Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <script src="Javascript/navbardAndFooter.js" defer></script>
+    <script src="Javascript/profileOrLogIn.js" defer></script>
+    <script src="Javascript/login.js" defer></script>
+    <script src="Javascript/profile.js" defer></script>
+</head>
+
+<body class="login-page">
+    <header id="navigation">
+        <div></div>
+    </header>
+
+    <div class="login-wrapper">
+        <div class="login-box">
+            <h1 class="logo-title">LEGACY <span>AUTO SPARES</span></h1>
+            <h2 class="form-title">LOGIN</h2>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Email Address :</label>
+                    <input type="email" required id="email">
+                </div>
+
+                <div class="input-group">
+                    <label>Password :</label>
+                    <input type="password" required id="password">
+                    <span id="togglePassword" class="toggle-btn">Show</span>
+                </div>
+
+                <p id="message"></p>
+                <p id = "completionMessage"></p>
+                <p id="exitPage" onclick="location.href='browse-products.html'"> Browse Products </p>
+                <button type="submit" class="btn-login">LOGIN</button>
+            </form>
+
+
+
+            <p class="account-prompt">Don't have an account ?</p>
+            <a href="las reg.html" class="btn-register">REGISTER</a>
+        </div>
+    </div>
+    <footer id="footer">
+        <div></div>
+    </footer>
+</body>
+
+</html>

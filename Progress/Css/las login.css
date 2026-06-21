@@ -1,0 +1,372 @@
+
+.login-page {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('../Image/login.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+}
+/*Text*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto ;
+    font-weight: auto;
+    font-style: normal;
+}
+/*Navbar*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 2%; 
+    background: #000;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    text-decoration: none;
+    height : 60px;
+    width: 200px;
+}
+.logo-img {
+    height: 90px; 
+    width: auto;
+    object-fit: contain;
+}
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    line-height: 0.70;
+    margin: 0;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+.logo-subtext {
+    color: #0066cc;
+    font-size:  0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    margin: 0;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+/* Main menu */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+.nav-link {
+    display: flex;
+    align-items: center; 
+    gap: 8px;          
+    text-decoration: none;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.nav-icon {
+    height: 25px;     
+    width: auto;
+    object-fit: contain;
+
+}
+.nav-link:hover {
+    color: #0066cc;
+}
+.nav-link:hover .nav-icon {
+    transform: scale(1.1);
+}
+.login-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/*Footer*/
+.footer-container {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 5% 20px;
+    
+}
+.footer-content {
+    display: flex; 
+    justify-content: space-between; 
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.footer-col h3 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px; 
+}
+.footer-col {
+    flex: 1;
+    
+}
+.footer-col a {
+    text-decoration: none; 
+    color: #ffffff;        
+    transition: color 0.3s ease;
+}
+.footer-col a:hover {
+    color: #0066cc;        
+}
+
+.footer-col li {
+    margin-bottom: 12px;  
+    font-size: 0.95rem;
+    color: #ffffff;           
+}
+.footer-col ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.status-box {
+    background-color: #0066cc;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.hours-detail {
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+.location { 
+    margin-bottom: 20px; 
+}
+.location h3 { 
+    font-size: 16px; 
+    margin-bottom: 5px; 
+    color: #e6e6e6; 
+}
+.location p { 
+    font-size: 0.95rem; 
+    color: #ffffff; 
+    line-height: 1.5; 
+    margin: 0; 
+}
+.directions { 
+    color: #0056b3; 
+    text-decoration: none; 
+    font-size: 0.95rem; 
+    font-weight: bold; 
+}
+/*he*/
+.footer-section h3 {
+    color: #ffffff;
+    margin-bottom: 25px;
+    font-size: 1.2rem;
+}
+
+.footer-logo {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* Icons and Links */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: flex-start;
+    color: #fff;
+}
+
+.footer-section ul li i {
+    color: #0052a3;
+    margin-right: 12px;
+    margin-top: 3px;
+    width: 20px;
+    text-align: center;
+}
+
+.footer-section ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #0052a3;
+}
+
+/* Active Link Highlight */
+.active-link a {
+    color: #5f5d8b;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-bottom hr {
+    border: 0;
+    border-top: 1px solid #6c6464c7;
+    margin-bottom: 20px;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    color: #ffffffd3;
+}
+
+/* The Blue Box */
+.login-box {
+    background: rgba(10, 25, 47, 0.6); 
+    padding: 50px 60px;
+    border-radius: 40px;
+    width: 70%;
+    max-width: 650px;
+    text-align: center;
+}
+.logo-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 5px;
+}
+.logo-title span {
+    color: #0066cc; 
+}
+/*Login <u>*/
+.form-title {
+    color: white;
+    text-decoration: underline;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+/* Input Styling */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #0066cc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 10px 15px;
+    background: rgba(0,0,0,0.2);
+}
+.input-group label {
+    color: white;
+    white-space: nowrap;
+    margin-right: 10px;
+    font-size: 0.95rem;
+}
+/*eye*/
+.input-group span{
+    color:white;
+    cursor: pointer;
+}
+.input-group input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+}
+/* Buttons *//*Login*/
+.btn-login {
+    background: #0B3D92;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    font-weight: 100;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 105px;
+    height: 40px;
+    border: 1px solid rgb(255, 255, 255);
+}
+/*Do not Have Account*/
+.account-prompt {
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: #ffffff;
+}
+/*Register*/
+.btn-register {
+    display: inline-block;
+    background: #0B3D92;
+    color: white;
+    text-decoration: none;
+    padding: 5px 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 130px;
+    height: 40px;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+#exitPage{
+    display: none;
+    font-weight: 300;
+    width: 150px;
+    margin:auto;
+    background: rgb(1, 91, 1);
+    color: white;
+    padding: 5px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 15px;
+    margin-top: 15px;
+    border:none;
+}
+
+#exitPage:hover{
+    background-color: rgb(0, 211, 0);
+}
+
+#message{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#completionMessage {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}

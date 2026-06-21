@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Auto Spare - Browse Products</title>
+    <link rel="stylesheet" href="Css/browse-products.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <script src="Javascript/navbardAndFooter.js" defer></script>
+    <script src="Javascript/profileOrLogIn.js" defer></script>
+    <script src="Javascript/productBrowse.js" defer></script>
+</head>
+<body>
+    <header id="navigation">
+         <div></div>
+    </header>
+    <section id="browse-products">
+        <section class="catalogue-section">
+            <div class="catalogue-header">
+                <h1 class="catalogue-title">Parts Catalogue</h1>
+                <p class="catalogue-subtitle">Genuine & Refurbished BMW Parts</p>
+                
+                <div id="search-container">
+                    <form>
+                        <input type="text" placeholder="Search" id="search-input">
+                        <button id="search-btn" onclick="search()">
+                        <img src="Image/Search.png">
+                        </button>
+                    </form>
+                </div>
+                <button id="clear">Clear Search</button>
+            </div>
+
+            <div id="product-grid">
+                <div id="loader"></div>
+            </div>
+        </section>
+    </section>
+    <footer id="footer">
+        <div></div>
+   </footer>
+</body>
+</html>

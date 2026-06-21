@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Product</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/add_product.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top-bar">
+
+            <div class="breadcrumb">
+
+                <a href="productmanagement.html" class="back-btn">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+
+                <div class="path">
+                    <span>Product Management</span>
+                    <span>/</span>
+                    <strong id="breadcrumb-order-number">Add Product</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Edit Form -->
+        <div class="card">
+
+            <div class="card-header">
+
+                <div class="icon-box">
+                    <i class="fa-solid fa-pen"></i>
+                </div>
+
+                <div>
+                    <h2>Add Product</h2>
+                    <p>Add new product to the database</p>
+                </div>
+
+            </div>
+
+            <div id="msg" class="msg"></div>
+
+            <form id="edit-order-form">
+
+                <div class="grid-3">
+
+                    <div class="form-group">
+                        <label>Product Name</label>
+                        <input type="text" id="input-product">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quality</label>
+                        <input type="text" id="input-quality">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Price</label>
+                        <input type="number" id="input-brand" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Number Of Units</label>
+                        <input type="number" id="input-stock" min="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Location Of Use</label>
+                        <input type="text" id="input-location" placeholder="- L/R">
+                    </div>
+
+                    <div class="form-group">
+                        <label>In Stock</label>
+                        <select id="input-instock">
+                            <option value="1" selected>Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- Images -->
+                <div class="form-group">
+                    <label>First Image Path</label>
+                    <textarea id="input-firstimg" placeholder="Image/product.png"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Second Image Path</label>
+                    <textarea id="input-secondimg" placeholder="Image/product2.png"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Third Image Path</label>
+                    <textarea id="input-thirdimg" placeholder="Image/product3.png"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Fourth Image Path</label>
+                    <textarea id="input-fourthimg" placeholder="Image/product4.png"></textarea>
+                </div>
+
+                <div class="bottom-actions">
+
+                    <button type="button" class="btn btn-outline large" id="cancel-btn-bottom">
+                        <i class="fa-solid fa-xmark"></i>
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="btn btn-danger large" id="submit-btn">
+                        <i class="fa-regular fa-floppy-disk"></i>
+                        Add Product
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+    <script src="../JS/add_product.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Auto Spares — FAQ Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/sidebar.css">
+    <link rel="stylesheet" href="../CSS/faqmanagement.css">
+</head>
+
+<body>
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>Admin Panel</h2>
+            </div>
+
+            <ul class="menu">
+
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="usermanagement.html">
+                        <i class="fa-solid fa-users"></i>
+                        User Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ordermanagement.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Order Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="productmanagement.html">
+                        <i class="fa-solid fa-box"></i>
+                        Product Management
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="faqmanagement.html">
+                        <i class="fa-solid fa-circle-question"></i>
+                        FAQ Management
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="logout">
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN -->
+        <div class="main">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <div class="page-title">FAQ Management</div>
+                    <span class="page-welcome">View/Answer Questions</span>
+                </div>
+            </header>
+
+            <main class="content">
+                <div class="panel">
+
+                    <div id="msg" class="msg"></div>
+
+                    <div class="toolbar">
+                        <div class="filter-tabs">
+                            <button class="filter-tab active" onclick="filterFAQ('all', this)">All</button>
+                            <button class="filter-tab" onclick="filterFAQ('unanswered', this)">Unanswered</button>
+                            <button class="filter-tab" onclick="filterFAQ('answered', this)">Answered</button>
+                        </div>
+                        <button class="add-btn" onclick="openAddModal()">
+                            <i class="fa-solid fa-plus"></i> Create FAQ
+                        </button>
+                    </div>
+
+                    <div class="faq-list" id="faqList">
+                        <div class="empty-state">Loading FAQs...</div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+    <!-- FAQ Modal Overlay -->
+    <div id="faqModal" class="faq-overlay">
+        <div class="faq-box">
+
+            <!-- Header -->
+            <div class="faq-header">
+                <h2 class="faq-title">Create FAQ</h2>
+                <button class="faq-close" onclick="closeAddModal()">✕</button>
+            </div>
+
+            <!-- Status message (success/error) -->
+            <div id="faqMsg" class="faq-msg"></div>
+
+            <!-- Subject -->
+            <div class="faq-field">
+                <label class="faq-label">Subject</label>
+                <input id="faqSubject" class="faq-input" type="text" placeholder="e.g. About Delivery">
+            </div>
+
+            <!-- Question -->
+            <div class="faq-field">
+                <label class="faq-label">Question</label>
+                <input id="faqQuestion" class="faq-input" type="text"
+                    placeholder="e.g. How many days does delivery take?">
+            </div>
+
+            <!-- Answer -->
+            <div class="faq-field">
+                <label class="faq-label">Answer</label>
+                <textarea id="faqAnswer" class="faq-input faq-textarea" rows="4"
+                    placeholder="Type the answer here..."></textarea>
+            </div>
+
+            <!-- Buttons -->
+            <div class="faq-actions">
+                <button class="faq-btn faq-btn-cancel" onclick="closeAddModal()">Cancel</button>
+                <button class="faq-btn faq-btn-save" onclick="submitFaq()">Save FAQ</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="../JS/faqmanagement.js"></script>
+    <script src="../JS/save_faq.js"></script>
+    <script src="../JS/admin_dashboard.js"></script>
+</body>
+
+</html>

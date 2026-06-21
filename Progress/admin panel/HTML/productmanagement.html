@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+
+    <link rel="stylesheet" href="../CSS/product.css">
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/sidebar.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- ============ SIDEBAR ============ -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>Admin Panel</h2>
+            </div>
+
+            <ul class="menu">
+
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="usermanagement.html">
+                        <i class="fa-solid fa-users"></i>
+                        User Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="ordermanagement.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Order Management
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="productmanagement.html">
+                        <i class="fa-solid fa-box"></i>
+                        Product Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="faqmanagement.html">
+                        <i class="fa-solid fa-circle-question"></i>
+                        FAQ Management
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="logout">
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <div class="page-header">
+
+                <div>
+                    <h1>Product Management</h1>
+                    <p>Manage all products in your store</p>
+                </div>
+
+                <button class="add-btn" onclick="window.location.href='addproduct.html'">
+                    <i class="fa-solid fa-plus"></i>
+                    Add New Product
+                </button>
+
+            </div>
+
+            <div class="table-card">
+
+                <table id="productsTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Quality</th>
+                            <th>Price (Rs.)</th>
+                            <th>In Stock</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+    <script src="../JS/get_products.js"></script>
+    <script src="../JS/delete_product.js"></script>
+    <script src="../JS/admin_dashboard.js"></script>
+</body>
+
+</html>

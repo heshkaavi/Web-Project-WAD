@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order-Managment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/sidebar.css">
+
+</head>
+
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h2>Admin Panel</h2>
+            </div>
+
+            <ul class="menu">
+
+                <li>
+                    <a href="dashboard.html">
+                        <i class="fa-solid fa-house"></i>
+                        Dashboard
+                    </a>
+                </li>
+
+                <li>
+                    <a href="usermanagement.html">
+                        <i class="fa-solid fa-users"></i>
+                        User Management
+                    </a>
+                </li>
+
+                <li class="active">
+                    <a href="ordermanagement.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Order Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="productmanagement.html">
+                        <i class="fa-solid fa-box"></i>
+                        Product Management
+                    </a>
+                </li>
+
+                <li>
+                    <a href="faqmanagement.html">
+                        <i class="fa-solid fa-circle-question"></i>
+                        FAQ Management
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="logout">
+                <a href="#">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </a>
+            </div>
+
+        </aside>
+
+        <div class="content">
+
+            <!-- Page Header -->
+            <section class="welcome">
+
+                <h2>Order Management</h2>
+                <p>Edit Orders / Manage Orders </p>
+
+            </section>
+
+            <section class="cards">
+
+                <div class="card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Pending Orders</h3>
+                    <h2 id="stat-pending-orders"></h2>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h3>Proceed Orders</h3>
+                    <h2 id="stat-proceed-orders"></h2>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-box"></i>
+                    <h3>Canceled Orders</h3>
+                    <h2 id="stat-Canceled-orders"></h2>
+                </div>
+
+                <div class="card">
+                    <i class="fa-solid fa-truck"></i>
+                    <h3>Completed Orders</h3>
+                    <h2 id="stat-completed-orders"></h2>
+                </div>
+
+            </section>
+            <!-- Orders Panel -->
+            <div class="panel">
+
+                <!-- Orders Table -->
+                <table class="orders-table">
+
+                    <thead>
+                        <tr>
+                            <th>Order #</th>
+                            <th>Customer Name </th>
+                            <th>City</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <!-- rows are inserted here by orders_table.js -->
+                    </tbody>
+
+                </table>
+
+            </div>
+            <script src="../JS/order_table.js"></script>
+            <script src="../JS/status_count.js"></script>
+            <script src="../JS/delete_order.js"></script>
+            <script>
+                document.querySelectorAll(".action-btn.edit").forEach(btn => {
+                    btn.addEventListener("click", function () {
+                        let orderId = this.getAttribute("data-id");
+                        window.location.href = '../HTML/edit_order.html?order_id=' + orderId;
+                    });
+                });
+            </script>
+            <script src="../JS/admin_dashboard.js"></script>
+        </div>
+    </div>
+</body>
+
+</html>
